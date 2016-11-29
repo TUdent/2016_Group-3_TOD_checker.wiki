@@ -48,7 +48,6 @@ Multiple locational attributes have been identified to determine how successful 
 + Reduced and hidden parking
 
 ###Diagrams of the user task flow
-open plugin -> load sample data (Rotterdam) -> select location (Rotterdam Alexander) -> check vicinity (800m) -> retrieve data from this area (public transport data) -> compare the data with TOD requirements (average residential density, num of transportation modes + nodes, amenity density etc.) -> report shortcomings & advantages (in a radar chart) -> summarize
 ![workflow](https://github.com/TUdent/GEO1005-Group-3/blob/master/workflow.jpg)
 
 Design
