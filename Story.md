@@ -1,5 +1,3 @@
-Story time
- 
 Once upon a time there was an urban planner working for the Municipality of Rotterdam. He wasn’t just some urban planner, he was the Manager of Operations of his department. His duty is to plan and build what the City Aldermen tell him to.
  
 Recently the Aldermen had a meeting with the Commission of the Netwerk Zuidelijke Randstad. At this meeting it was concluded that, on behalf of the mobility of Rotterdam, locations of future nodes have to be defined. These nodes are not just some random locations, they have to provide at some level to the requirements of the Transit Oriented Development theory.
