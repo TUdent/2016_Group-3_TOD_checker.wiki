@@ -49,6 +49,7 @@ Multiple locational attributes have been identified to determine how successful 
 
 ###Diagrams of the user task flow
 ![workflow](https://github.com/TUdent/GEO1005-Group-3/blob/master/workflow.jpg)
+![user flow chart](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/user%20flow%20chart.jpg)
 
 Design
 ![interface](https://github.com/TUdent/GEO1005-Group-3/blob/master/interface.PNG)
