@@ -26,6 +26,7 @@ Our applications is made to increase the speed with which these factors can be a
 
 ## What the SDSS does:
 The application will visualize how suitable a location is for transit oriented development. The main screen is a map of Rotterdam. On this map a specific location can be selected. For this location the required data is presented to the user in three windows. 
+![workflow](https://github.com/TUdent/GEO1005-Group-3/blob/master/workflow.jpg)
 
 ##### Window 1:
 Radar chart of characteristics 
@@ -48,7 +49,6 @@ Multiple locational attributes have been identified to determine how successful 
 + Reduced and hidden parking
 
 ###Diagrams of the user task flow
-![workflow](https://github.com/TUdent/GEO1005-Group-3/blob/master/workflow.jpg)
 ![user flow chart](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/user%20flow%20chart.jpg)
 
 Design
