@@ -49,7 +49,7 @@ Multiple locational attributes have been identified to determine how successful 
 + Reduced and hidden parking
 
 ###Diagrams of the user task flow
-![user flow chart](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/user%20flow%20chart.jpg)
+![userflow](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/userflow.jpg)
 
 Design
 ![interface](https://github.com/TUdent/GEO1005-Group-3/blob/master/interface.PNG)
