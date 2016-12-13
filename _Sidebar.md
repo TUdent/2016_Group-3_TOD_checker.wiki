@@ -1,7 +1,8 @@
-I am a sidebar
+Navigation
 
 [Welcome](https://github.com/TUdent/2016_Group-3_TOD_checker/wiki)
 
 [Story](https://github.com/TUdent/2016_Group-3_TOD_checker/wiki/Story)
-*[Concept]
+
+[Concept](https://github.com/TUdent/2016_Group-3_TOD_checker/wiki)
 
