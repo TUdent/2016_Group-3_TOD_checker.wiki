@@ -1,12 +1,55 @@
-Once upon a time there was an urban planner working for the Municipality of Rotterdam. He wasn’t just some urban planner, he was the Manager of Operations of his department. His duty is to plan and build what the City Aldermen tell him to.
- 
-Recently the Aldermen had a meeting with the Commission of the Netwerk Zuidelijke Randstad. At this meeting it was concluded that, on behalf of the mobility of Rotterdam, locations of future nodes have to be defined. These nodes are not just some random locations, they have to provide at some level to the requirements of the Transit Oriented Development theory.
- 
-The task of the urban planner is now to identify the possible locations of the nodes, and what the qualities at these nodes are. His objective is to present a top 5 of locations to the City Aldermen. However, these Aldermen all have their own agenda concerning the built environment. Some are more keen on having green and environmentally unstainable areas, others are more concerned about the mobility and accessibility of the locations.
- 
-To identify the locations and show the qualities the urban planner uses the TOD checker plugin for QGIS. Normally it takes several of his staff to identify the qualities of various locations. This is a timely process that has to be coordinated carefully in order to get comparable results per location. 
+# Placemaker
 
+## Client
+Urban planners of the municipality of Rotterdam.
 
-The TOD-Checker plugin shows the existing qualities of a selected location in the light of the requirements of Transit Oriented Development, such as proximity to public transport stops, definition of public spaces, active ground detail and so on. The plugin also makes it possible to put emphasis on certain aspects on the go, meaning that during a meeting the qualities of locations can be altered according to the preferences of the Aldermen.
+##Application
+Inform urban planners what possibilities and limitations a location offers for a Transport Oriented Development hub.
+
+##Scenario & Case
+Public transportation is a very important part in making the city of Rotterdam Future Proof. The plug-in that will be developed by Group 3 will shed light on how the locational properties are regarding to guidelines according to the Transit Oriented Development Theory [SOURCE]. 
  
-The outcomes of this qualities are shown per location to the urban planner, and he can compare them to other locations. 
+The municipality of Rotterdam deals with several challenges in the department of transportation. Numbers show that car usage keeps rising and the population is increasing. This leads to congestion and air pollution in the city. The general vision of Transport Oriented Development (TOD) deals with these challenges by promoting public transportation through adaptations of the built environment [Insert source].
+
+Numerous hours are wasted by urban planners on gathering locational information by hand. This process is both costly and time consuming, and more important: this process can be automated. All the data is available, but comes from different sources and is raw.
+
+Having an application that both collects and analyzes the relevant data will speed up the urban planning process. Secondly this tool will be valuable for presentation purposes, it visualizes relevant in such a way that it is easy to understand. And finally the application can be used to determine the effectiveness of implementations made by the urban planners.
+User group
+
+According to the Zuidvleugel Project the region of Rotterdam should redevelop and restructure public transportation stations. The changes the living conditions and accessibility, and therefore stimulate the economy in a wider sense.
+
+The Zuidvleugel project has determined eight factors that can be used as guidelines for determining the possibilities a location offers in creating a transportation node.
+
+These components together lay the groundwork for a new transportation hub. The possible location of a new station is not only a matter of numbers and computerized processes, it is the a variety of stakeholders [Insert stakeholders] that ultimately decide where new hubs are going to be built.
+
+Our applications is made to increase the speed with which these factors can be analysed and visualised by the Urban Planners of Rotterdam.
+
+## What the SDSS does:
+The application will visualize how suitable a location is for transit oriented development. The main screen is a map of Rotterdam. On this map a specific location can be selected. For this location the required data is presented to the user in three windows. 
+![workflow](https://github.com/TUdent/GEO1005-Group-3/blob/master/workflow.jpg)
+
+##### Window 1:
+Radar chart of characteristics 
+##### Window 2:
+Characteristics compared to ‘ideal’ values: show what is good and what is lacking.
+##### Window 3:
+Comparison with other locations or the same location over time.
+
+Multiple locational attributes have been identified to determine how successful a place is. These attributes are called Elements of Placemaking by the TOD institute. Our application will use these eight elements to determine the living conditions of a location.
+ 
+## Elements of Placemaking and corresponding data
+
++ Close proximity to Rail station
++ Well defined public spaces - outdoor rooms
++ Mix of uses - lively, vibrant places
++ Pedestrian scale - comfortable, safe, enjoyable
++ Active ground floor retail
++ Sidewalk cafes
++ Tree lined streets
++ Reduced and hidden parking
+
+###Diagrams of the user task flow
+![userflow](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/userflow.jpg)
+
+Design
+![interface](https://github.com/TUdent/GEO1005-Group-3/blob/master/interface.PNG)
