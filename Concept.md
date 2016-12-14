@@ -1,10 +1,8 @@
-# Placemaker
-
 ## Client
 Urban planners of the municipality of Rotterdam.
 
-##Application
-Inform urban planners what possibilities and limitations a location offers for a Transport Oriented Development hub.
+## Application
+Inform urban planners what possibilities and limitations a location offers for a Transport Oriented Development hub and compare selected location with each other.
 
 ##Scenario & Case
 Public transportation is a very important part in making the city of Rotterdam Future Proof. The plug-in that will be developed by Group 3 will shed light on how the locational properties are regarding to guidelines according to the Transit Oriented Development Theory [SOURCE]. 
