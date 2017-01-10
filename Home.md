@@ -1,18 +1,18 @@
-Welcome to the Wiki page of TOD Checker, the Plugin for Qgis that retrieves qualities of a selected location in the light of Transit Oriented Development!
+# Welcome to the Wiki page of TOD Checker, the Plugin for Qgis that retrieves qualities of a selected location in the light of Transit Oriented Development!
 
-Authors:
+## Authors:
 
 Weiran Li
 Roeland Meulmeester
 Jippe van der Maaden
 
-Scenario:
+## Scenario:
 
-Implementation Platform:
+## Implementation Platform:
 
 QGIS plugin
 
-Extended Scenario:
+## Extended Scenario:
 
 Once upon a time there was an urban planner working for the Municipality of Rotterdam. He wasn’t just some urban planner, he was the Manager of Operations of his department. His duty is to plan and build what the City Aldermen tell him to.
  
