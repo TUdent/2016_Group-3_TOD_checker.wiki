@@ -1,1 +1,1 @@
-![Concept](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/Concept.jpg)
+![Concept](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/1200m.JPG)
