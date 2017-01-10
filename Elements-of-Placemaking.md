@@ -1,4 +1,4 @@
-**Welcome to the Elements of Placemaking. A brief explaination of these eight elements as defined by the TOD institute will be given here.**
+**Welcome to the Elements of Placemaking. A brief explaination of these eight elements as defined by the TOD institute will be given here. [*source*](http://www.tod.org/placemaking.html)**
 
 #
 **Close proximity to railstation**
