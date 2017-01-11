@@ -5,6 +5,8 @@
 
 The heart of successful TODs is close proximity to rail stations, plus the quality of the walking experience to enable and encourage high levels of walking and biking to and from the station. Projects should be no more than a 1/4 to 1/2 mile from a rail station (currently in operation, or under construction). Rail includes high speed rail, commuter rail, metro, light rail, and streetcar. This close proximity enables people to get to the station within a comfortable 5-10 minute walk.
 
+![](http://www.tod.org/images/248_CloseProx2249.jpg)
+
 ##
 **Well defined public spaces - outdoor rooms**
 
