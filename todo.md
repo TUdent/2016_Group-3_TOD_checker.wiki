@@ -71,3 +71,17 @@ amount of cafes
 r = 400
 
 amount of shops
+
+**Colour Scheme**
+
+'#0101ff'
+'#01ff01'
+'#ff0101'
+'#ffff01'
+'#ff01ff'
+'#01ffff'
+'#7f0101'
+'#017f01'
+'#7f017f'
+'#7f7f01'
+'#7f7f7f'
