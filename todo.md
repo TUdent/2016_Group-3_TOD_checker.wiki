@@ -15,6 +15,7 @@ Enhance User Experience:
 **- Add name is very important!!!!! (pop up button)**
 
 - Add name to list as well (when selecting)
+
 **- No limit of visualisation on radar chart**
 
 **- Data tab gives impression of different scenario's**
