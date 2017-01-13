@@ -6,6 +6,11 @@ Enhance User Experience:
 - Layer name in Table
 - Legend at radar chart (Which color is which location?)
 - Title of radar chart
+- Clear button ('Clear selection', as a 3rd button)
+- Plugin opens on 'Data' tab
+- Change labels on Radar chart
+
+labels = numpy.array(['Proximity to railstation', 'Publiic spaces', 'Mix of uses', 'Pedestrian scale', 'Ground floor retail', 'Sidewalk cafes', 'Tree lined streets', 'Reduced parking'])
 
 
 #Each element of placemaking:
