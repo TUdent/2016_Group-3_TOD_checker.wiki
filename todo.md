@@ -4,21 +4,21 @@ Enhance User Experience:
 
 - Always have the table
 - Table should show the same number of attributes
-!- In the report add 'save as .csv' (for study purposes)
-!- Coordinates might be usefull in csv (dont throw away!)
-!- Buurten name sometimes doesn't suffice, !when selecting a location manually give a name to the layer!
+**- In the report add 'save as .csv' (for study purposes)**
+**- Coordinates might be usefull in csv (dont throw away!)**
+**- Buurten name sometimes doesn't suffice, !when selecting a location manually give a name to the layer!**
 - Text of lable should match to the action 'Click site location', 'Stop selecting'
-!- Add name is very important!!!!! (pop up button)
+**- Add name is very important!!!!! (pop up button)**
 - Add name to list as well (when selecting)
-!- No limit of visualisation on radar chart
-!- Data tab gives impression of different scenario's
+**- No limit of visualisation on radar chart**
+**- Data tab gives impression of different scenario's**
 - Legend of the eight ... abrheviation
 
-!- Have a background loaded (OSM, GoogleMaps) that gives context
+**- Have a background loaded (OSM, GoogleMaps) that gives context**
 - Distinguis layers from background (thicker edging, transparancy)
 SEND!- Make this list clickable so it zooms to the selected location
-!- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
-SEND!- Toggle button while selecting
+**- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
+SEND!- Toggle button while selecting**
 
 - Concentric circle (Single polygon, multiple radiuses shown), fix colours (up to 10, rulebased) inside the layer. Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - Change overall name 'Trial'
@@ -29,13 +29,15 @@ SEND!- Toggle button while selecting
 - Clear button ('Clear selection', as a 3rd button)
 - Plugin opens on 'Data' tab
 - Change labels on Radar chart
-!- Save the image of the Radar chart as png(matplotlib comes with saving)
+**- Save the image of the Radar chart as png(matplotlib comes with saving)**
 - 'Hairdress' data (clip)
 - Update data styles
 - Rename layers
 - Sample data: when making the project save it in the same map so it doesn't remember the absolute path
 - Open sample data right away
-Monday after luch- When saving data choose a name and store in sample_data/scenario's
+
+Monday after luch
+- When saving data choose a name and store in sample_data/scenario's
 
 labels = numpy.array(['Proximity to railstation', 'Publiic spaces', 'Mix of uses', 'Pedestrian scale', 'Ground floor retail', 'Sidewalk cafes', 'Tree lined streets', 'Reduced parking'])
 
