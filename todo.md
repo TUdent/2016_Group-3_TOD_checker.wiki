@@ -4,19 +4,28 @@ Enhance User Experience:
 
 - Always have the table
 - Table should show the same number of attributes
+
 **- In the report add 'save as .csv' (for study purposes)**
+
 **- Coordinates might be usefull in csv (dont throw away!)**
+
 **- Buurten name sometimes doesn't suffice, !when selecting a location manually give a name to the layer!**
 - Text of lable should match to the action 'Click site location', 'Stop selecting'
+
 **- Add name is very important!!!!! (pop up button)**
+
 - Add name to list as well (when selecting)
 **- No limit of visualisation on radar chart**
+
 **- Data tab gives impression of different scenario's**
+
 - Legend of the eight ... abrheviation
 
 **- Have a background loaded (OSM, GoogleMaps) that gives context**
+
 - Distinguis layers from background (thicker edging, transparancy)
 SEND!- Make this list clickable so it zooms to the selected location
+
 **- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
 SEND!- Toggle button while selecting**
 
