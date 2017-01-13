@@ -1,9 +1,22 @@
+Done:
+
+To Check:
+
+- Title of radar chart
+
+- Legend of the eight ... abrheviation
+
+**- No limit of visualisation on radar chart**
+
+- Change labels on Radar chart
+
+- Table should show the same number of attributes
+
 To do:
 
 Enhance User Experience:
 
 - Always have the table
-- Table should show the same number of attributes
 
 **- In the report add 'save as .csv' (for study purposes)**
 
@@ -16,15 +29,12 @@ Enhance User Experience:
 
 - Add name to list as well (when selecting)
 
-**- No limit of visualisation on radar chart**
-
 **- Data tab gives impression of different scenario's**
-
-- Legend of the eight ... abrheviation
 
 **- Have a background loaded (OSM, GoogleMaps) that gives context**
 
 - Distinguis layers from background (thicker edging, transparancy)
+
 SEND!- Make this list clickable so it zooms to the selected location
 
 **- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
@@ -35,11 +45,11 @@ SEND!- Toggle button while selecting**
 - Layer name (Buurt)
 - Layer name in Table
 - Legend at radar chart (Which color is which location?)
-- Title of radar chart
 - Clear button ('Clear selection', as a 3rd button)
 - Plugin opens on 'Data' tab
-- Change labels on Radar chart
+
 **- Save the image of the Radar chart as png(matplotlib comes with saving)**
+
 - 'Hairdress' data (clip)
 - Update data styles
 - Rename layers
@@ -48,9 +58,6 @@ SEND!- Toggle button while selecting**
 
 Monday after luch
 - When saving data choose a name and store in sample_data/scenario's
-
-labels = numpy.array(['Proximity to railstation', 'Publiic spaces', 'Mix of uses', 'Pedestrian scale', 'Ground floor retail', 'Sidewalk cafes', 'Tree lined streets', 'Reduced parking'])
-
 
 #Each element of placemaking:
 
