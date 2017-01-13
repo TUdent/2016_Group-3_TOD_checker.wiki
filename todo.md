@@ -2,6 +2,7 @@ To do:
 
 Enhance User Experience:
 
+- Change overall name 'Trial'
 - Layer name (Buurt)
 - Layer name in Table
 - Legend at radar chart (Which color is which location?)
