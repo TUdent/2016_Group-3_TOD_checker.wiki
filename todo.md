@@ -8,21 +8,21 @@ Enhance User Experience:
 - Title of radar chart
 
 
-Each element of placemaking:
+##Each element of placemaking:
 
-Tree lined streets (2016_Rotterdam_trees.shp):
+#Tree lined streets (2016_Rotterdam_trees.shp):
 
 r = 200
 
 amount of trees
 
-Sidewalk cafes(RotCafe.shp):
+#Sidewalk cafes(RotCafe.shp):
 
 r = 200
 
 amount of cafes
 
-Active ground floor retail:
+#Active ground floor retail:
 
 r = 400
 
