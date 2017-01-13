@@ -11,13 +11,16 @@ Enhance User Experience:
 Each element of placemaking:
 
 Tree lined streets (2016_Rotterdam_trees.shp):
+
 r = 200
 amount of trees
 
 Sidewalk cafes(RotCafe.shp):
+
 r = 200
 amount of cafes
 
 Active ground floor retail:
+
 r = 400
 amount of shops
