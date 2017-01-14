@@ -48,7 +48,7 @@ SEND!- Toggle button while selecting**
 - Clear button ('Clear selection', as a 3rd button)
 - Plugin opens on 'Data' tab
 
-**- Save the image of the Radar chart as png(matplotlib comes with saving)**
+**- Save the image of the Radar chart as png(matplotlib comes with saving)** (done)
 
 - 'Hairdress' data (clip)
 - Update data styles
