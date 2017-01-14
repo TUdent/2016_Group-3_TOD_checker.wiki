@@ -10,19 +10,19 @@ To Check:
 
 - Change labels on Radar chart
 
-- Table should show the same number of attributes
+- Table should show the same number of attributes (check)
 
 To do:
 
 Enhance User Experience:
 
-- Always have the table
+- Always have the table (check)
 
 **- In the report add 'save as .csv' (for study purposes)**
 
 **- Coordinates might be usefull in csv (dont throw away!)**
 
-**- Buurten name sometimes doesn't suffice, !when selecting a location manually give a name to the layer!**
+**- Buurten name sometimes doesn't suffice, !when selecting a location manually give a name to the layer!** (check)
 - Text of lable should match to the action 'Click site location', 'Stop selecting'
 
 **- Add name is very important!!!!! (pop up button)**
@@ -33,7 +33,7 @@ Enhance User Experience:
 
 **- Have a background loaded (OSM, GoogleMaps) that gives context**
 
-- Distinguis layers from background (thicker edging, transparancy)
+- Distinguish layers from background (thicker edging, transparancy)
 
 SEND!- Make this list clickable so it zooms to the selected location
 
@@ -43,7 +43,7 @@ SEND!- Toggle button while selecting**
 - Concentric circle (Single polygon, multiple radiuses shown), fix colours (up to 10, rulebased) inside the layer. Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - Change overall name 'Trial'
 - Layer name (Buurt)
-- Layer name in Table
+- Layer name in Table (check)
 - Legend at radar chart (Which color is which location?)
 - Clear button ('Clear selection', as a 3rd button)
 - Plugin opens on 'Data' tab
