@@ -12,6 +12,8 @@ To Check:
 
 - Table should show the same number of attributes (done)
 
+- Size constraint to widget in order to allways display the full radar chart and title
+
 To do:
 
 Enhance User Experience:
