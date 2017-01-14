@@ -18,7 +18,7 @@ Enhance User Experience:
 
 - Always have the table (done)
 
-**- In the report add 'save as .csv' (for study purposes)**
+**- In the report add 'save as .csv' (for study purposes)** (done)
 
 **- Coordinates might be usefull in csv (dont throw away!)**
 
