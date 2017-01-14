@@ -8,7 +8,7 @@ To Check:
 
 **- No limit of visualisation on radar chart** (done)
 
-- Change labels on Radar chart
+- Change labels on Radar chart (done)
 
 - Table should show the same number of attributes (done)
 
@@ -41,8 +41,8 @@ SEND!- Make this list clickable so it zooms to the selected location
 SEND!- Toggle button while selecting**
 
 - Concentric circle (Single polygon, multiple radiuses shown), fix colours (up to 10, rulebased) inside the layer. Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
-- Change overall name 'Trial'
-- Layer name (Buurt)
+- Change overall name 'Trial' (done)
+- Layer name, to be filled in by user (done)
 - Layer name in Table (done)
 - Legend at radar chart (Which color is which location?)
 - Clear button ('Clear selection', as a 3rd button)
