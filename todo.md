@@ -6,8 +6,6 @@ To do:
 
 Enhance User Experience:
 
-**- Coordinates might be usefull in csv (dont throw away!)**
-
 **- Data tab gives impression of different scenario's**
 
 **- Have a background loaded (OSM, GoogleMaps) that gives context**
