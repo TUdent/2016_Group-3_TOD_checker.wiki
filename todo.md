@@ -16,12 +16,13 @@ SEND!**
 - Make this list clickable so it zooms to the selected location
 - Distinguish layers from background (thicker edging, transparancy)
 - Text of lable should match to the action 'Click site location', 'Stop selecting'
-- Add name to list as well (when selecting)
-- Toggle button while selecting
 - Concentric circle (Single polygon, multiple radiuses shown), fix colours (up to 10, rulebased) inside the layer. Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - Legend at radar chart (Which color is which location?)
 - Clear button ('Clear selection', as a 3rd button)
 - Plugin opens on 'Data' tab
+
+Sample Data:
+
 - 'Hairdress' data (clip)
 - Update data styles
 - Rename layers
