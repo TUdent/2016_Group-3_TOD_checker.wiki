@@ -1,6 +1,9 @@
-To Check:
+To be done:
 
-- Legend of the eight ... abrheviation
+- Legend of the eight (abbreviations)
+- Do something with the dropdown menu
+- Have a background loaded (OSM, GoogleMaps) that gives context
+- 
 
 To do:
 
@@ -29,7 +32,7 @@ Sample Data:
 - Sample data: when making the project save it in the same map so it doesn't remember the absolute path
 - Open sample data right away
 
-Monday after luch
+Monday after lunch
 
 - When saving data choose a name and store in sample_data/scenario's
 - Concentric circle (Single polygon, multiple radiuses shown), fix colours (up to 10, rulebased) inside the layer.
