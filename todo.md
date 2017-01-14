@@ -6,7 +6,7 @@ To Check:
 
 - Legend of the eight ... abrheviation
 
-**- No limit of visualisation on radar chart**
+**- No limit of visualisation on radar chart** (check)
 
 - Change labels on Radar chart
 
