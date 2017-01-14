@@ -6,23 +6,23 @@ To Check:
 
 - Legend of the eight ... abrheviation
 
-**- No limit of visualisation on radar chart** (check)
+**- No limit of visualisation on radar chart** (done)
 
 - Change labels on Radar chart
 
-- Table should show the same number of attributes (check)
+- Table should show the same number of attributes (done)
 
 To do:
 
 Enhance User Experience:
 
-- Always have the table (check)
+- Always have the table (done)
 
 **- In the report add 'save as .csv' (for study purposes)**
 
 **- Coordinates might be usefull in csv (dont throw away!)**
 
-**- Buurten name sometimes doesn't suffice, !when selecting a location manually give a name to the layer!** (check)
+**- Buurten name sometimes doesn't suffice, !when selecting a location manually give a name to the layer!** (done)
 - Text of lable should match to the action 'Click site location', 'Stop selecting'
 
 **- Add name is very important!!!!! (pop up button)**
@@ -43,7 +43,7 @@ SEND!- Toggle button while selecting**
 - Concentric circle (Single polygon, multiple radiuses shown), fix colours (up to 10, rulebased) inside the layer. Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - Change overall name 'Trial'
 - Layer name (Buurt)
-- Layer name in Table (check)
+- Layer name in Table (done)
 - Legend at radar chart (Which color is which location?)
 - Clear button ('Clear selection', as a 3rd button)
 - Plugin opens on 'Data' tab
