@@ -16,10 +16,8 @@ Enhance User Experience:
 **- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
 SEND!**
 
-- Make this list zoom to the selected location
 - Distinguish layers from background (thicker edging, transparancy)
-- Text of lable should match to the action 'Click site location', 'Stop selecting'
- Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
+- Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - Legend at radar chart (Which color is which location?)
 - Plugin opens on 'Data' tab
 
