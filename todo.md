@@ -9,7 +9,6 @@ Enhance User Experience:
 
 **- Data tab gives impression of different scenario's**
 
-- Legend at radar chart (Which color is which location?)
 - Plugin opens on 'Data' tab
 
 Sample Data:
