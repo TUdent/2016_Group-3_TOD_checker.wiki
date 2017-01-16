@@ -1,15 +1,13 @@
 To be done:
 
-- Do something with the dropdown menu
 - Have a background loaded (OSM, GoogleMaps) that gives context
+
+- Rename the stuff
 
 To do:
 
 Enhance User Experience:
 
-**- Data tab gives impression of different scenario's**
-
-- Plugin opens on 'Data' tab
 
 Sample Data:
 
@@ -17,7 +15,6 @@ Sample Data:
 - One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
 SEND!
 - Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
-- 'Hairdress' data (clip)
 
 Monday after lunch
 
