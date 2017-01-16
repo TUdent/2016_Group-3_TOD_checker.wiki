@@ -17,23 +17,37 @@ Monday after lunch:
 
 #Each element of placemaking:
 
-**Tree lined streets (2016_Rotterdam_trees.shp):**
+Proximity to Railstation
+r=800
+amount of RET&Train Stops
 
-r = 200
+Public Spaces
+r=400
+Amount of Bike Parking Sheds
 
-amount of trees
+Mix of Uses
+r=400
+Amount of Cafes / Amount of Shops
 
-**Sidewalk cafes(RotCafe.shp):**
+Pedestrian Scale
+r=100
+Amount of Street Lights
 
-r = 200
+Ground floor Retail
+r=400
+Amount of Shops
 
-amount of cafes
+Sidewalk Cafes
+r=200
+Amount of Cafes
 
-**Active ground floor retail:**
+Tree lined Streets
+r=200
+Amount of Trees
 
-r = 400
-
-amount of shops
+Reduced parking
+r=800
+Amoutnt of Parking Garages
 
 **Colour Scheme**
 
