@@ -2,10 +2,8 @@ To do:
 
 Sample Data:
 
-- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
-SEND!
 
-- Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
+- Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 5 (add it at the bottom)
 
 Monday after lunch:
 
