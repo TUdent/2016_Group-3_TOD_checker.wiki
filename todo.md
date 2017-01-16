@@ -1,25 +1,19 @@
-To be done:
-
-- Have a background loaded (OSM, GoogleMaps) that gives context
-
-- Rename the stuff
-
 To do:
-
-Enhance User Experience:
-
 
 Sample Data:
 
-- Have a background loaded (OSM, GoogleMaps) that gives context
 - One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
 SEND!
+
 - Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 
-Monday after lunch
+Monday after lunch:
 
 - When saving data choose a name and store in sample_data/scenario's
-- Concentric circle (Single polygon, multiple radiuses shown), fix colours (up to 10, rulebased) inside the layer.
+
+
+
+
 
 #Each element of placemaking:
 
