@@ -1,9 +1,7 @@
 To be done:
 
-- Legend of the eight (abbreviations)
 - Do something with the dropdown menu
 - Have a background loaded (OSM, GoogleMaps) that gives context
-- 
 
 To do:
 
@@ -11,18 +9,15 @@ Enhance User Experience:
 
 **- Data tab gives impression of different scenario's**
 
-**- Have a background loaded (OSM, GoogleMaps) that gives context**
-
-**- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
-SEND!**
-
-- Distinguish layers from background (thicker edging, transparancy)
-- Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - Legend at radar chart (Which color is which location?)
 - Plugin opens on 'Data' tab
 
 Sample Data:
 
+- Have a background loaded (OSM, GoogleMaps) that gives context
+- One layer with different features (well defined data model) This table should be ready with all the attributes (waiting to be filled) and we can insert features to this layer. If clear we remove all those features.
+SEND!
+- Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - 'Hairdress' data (clip)
 - Update data styles
 - Rename layers
