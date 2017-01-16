@@ -19,10 +19,6 @@ Sample Data:
 SEND!
 - Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 10 (add it at the bottom)
 - 'Hairdress' data (clip)
-- Update data styles
-- Rename layers
-- Sample data: when making the project save it in the same map so it doesn't remember the absolute path
-- Open sample data right away
 
 Monday after lunch
 
