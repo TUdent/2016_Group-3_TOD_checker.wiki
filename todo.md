@@ -5,6 +5,7 @@ Sample Data:
 
 Monday after lunch:
 
+- Add color style according to rownumber to 'Result' layer
 - When saving data choose a name and store in sample_data/scenario's
 
 
