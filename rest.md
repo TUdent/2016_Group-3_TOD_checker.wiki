@@ -6,7 +6,7 @@ Urban planners of the municipality of Rotterdam.
 ## Plugin
 Inform urban planners what possibilities and limitations a location offers for a Transport Oriented Development hub and compare selected location with each other.
 
-![Concept](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/Concept.jpg)
+![Concept](https://github.com/TUdent/2016_Group-3_TOD_checker/blob/master/Wiki/Concept.jpg)
 
 ## Why this Plugin?
 Public transportation is a very important part in making the city of Rotterdam Future Proof. The plug-in that will be developed by Group 3 will shed light on how the locational properties are regarding to guidelines according to the Transit Oriented Development Theory [SOURCE]. 
