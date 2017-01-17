@@ -3,8 +3,6 @@ To do:
 Sample Data:
 
 
-- Add the color to the ROWNUMBER not the IDNUMBER. Add one without filter, to be the default color after 5 (add it at the bottom)
-
 Monday after lunch:
 
 - When saving data choose a name and store in sample_data/scenario's
