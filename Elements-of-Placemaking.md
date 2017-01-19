@@ -4,7 +4,7 @@
 <img align="right" src="http://www.tod.org/images/248_CloseProx2249.jpg" width="128">
 **PtR - close Proximity to Railstation**
 
-The heart of successful TODs is close proximity to rail stations, plus the quality of the walking experience to enable and encourage high levels of walking and biking to and from the station. Projects should be no more than a 1/4 to 1/2 mile from a rail station (currently in operation, or under construction). Rail includes high speed rail, commuter rail, metro, light rail, and streetcar. This close proximity enables people to get to the station within a comfortable 5-10 minute walk.
+The heart of successful TODs is close proximity to rail stations, plus the quality of the walking experience to enable and encourage high levels of walking and biking to and from the station. Projects should be no more than 800 to 1200 meters from a rail station (currently in operation, or under construction). Rail includes high speed rail, commuter rail, metro, light rail, and streetcar. This close proximity enables people to get to the station within a comfortable 5-10 minute walk.
 
 ##
 <img align="right" src="http://www.tod.org/images/249_Bethesda_Rw_Crp249.gif" width="128">
